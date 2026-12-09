@@ -1,1 +1,68 @@
-css
+:root{
+    --primary-color:rgb(222, 225, 17);
+}
+
+div{
+    height: 200px;
+    width: 200px;
+    border:1px solid blue
+}
+.div1{
+    background-color:var(--primary-color);
+}
+.div2{
+    background-color: rgb(255,255,255);
+}
+.div3{
+    /* background-color: rgba(0,255,0,1); */
+    background-color: #0000ff;
+}
+h1{
+    font-size: 22px;
+    color: var(--primary-color);
+    text-transform:capitalize;
+    text-decoration:none;
+    font-weight:400;
+    text-align: start;
+    font-family: "Bitcount Grid Double", system-ui;
+    /* word-spacing: px; */
+    /* line-height: 300px; */
+
+}
+button:hover{
+    background-color: blue;
+    cursor: pointer;
+}
+input:focus{
+    background-color: blueviolet;
+}
+h1::before{
+    content: "ugsot";
+    color: green;
+}
+p{
+    color:var(--primary-color);
+}
+input::placeholder{
+    color:var(--primary-color)
+}
+.fruits li:nth-child(even){
+    color: rgb(45, 215, 7);
+}
+
+
+@media print{
+    div{
+        display: none;
+
+    }
+    h1{
+        color: blueviolet;
+    }
+}
+
+@media screen and (min-width:700px) and (max-width:900px){
+    body{
+        background-color: yellow;
+    }
+}

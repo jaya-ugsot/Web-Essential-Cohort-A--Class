@@ -1,0 +1,40 @@
+/* Default: Laptop and Desktop */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    background-color: black;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+    text-align: center;
+    flex: 1;
+}
+
+.navbar a:hover {
+    background-color: gray;
+}
+
+/* Tablet and Mobile */
+
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .navbar a {
+        width: 100%;
+    }
+
+}

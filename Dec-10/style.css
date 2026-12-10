@@ -1,0 +1,54 @@
+.div1{
+    height: 800px;
+    width: 800px;
+    border: 1px solid red;
+    background-color: red;
+   margin-left: 160px;
+   margin-top: 150px;
+    /* background:red; */
+    /* border: 1px solid red; */
+    /* transition-property: border;
+    
+    transition-duration: 10s;
+    transition-timing-function: linear;
+    transition-delay: 0s; */
+    /* transition: 5s ease ; */
+    /* margin-top: 200px;
+    margin-left: 800px;
+    background-color: blueviolet;
+    animation:spin 10s linear infinite; */
+    animation: rotate 5s linear infinite;
+   
+}
+
+.ball{
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    border-radius: 50%;
+    animation: move-ball 5s linear infinite;
+}
+@keyframes move-ball {
+    0%{
+        transform: translate(0px,0px);
+    }
+    25%{
+        transform: translate(700px,0px);
+    }
+    50%{
+        transform: translate(700px,700px);
+    }
+    75%{
+        transform: translate(0px,700px);
+    }
+    100%{
+        transform: translate(0px,0px);
+    }
+}
+
+@keyframes rotate{
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
